@@ -913,3 +913,21 @@ https://github.com/StefanTheCode/dotnet_interview_questions
 
 ## Angular
 https://github.com/sudheerj/angular-interview-questions
+
+## 800+ interview question on .net backend
+https://bool.dev/blog/detail/net-interview-questions
+
+## Backend From first principles
+https://www.youtube.com/watch?v=0Rwb4Xmlcwc&list=PLui3EUkuMTPgZcV0QhQrOcwMPcBCcd_Q1
+
+## System design 
+https://designedtoscale.app/
+
+## System Design by Karan Pratap Singh
+https://github.com/karanpratapsingh/system-design
+
+## AI very basics 1 hr in Hindi - Apna college
+https://www.youtube.com/watch?v=bZxAKA69xqg
+
+## RAG explained in 15 mins - Apna college
+https://www.youtube.com/watch?v=Ty8gcCKuwNI
