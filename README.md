@@ -926,6 +926,9 @@ https://designedtoscale.app/
 ## System Design by Karan Pratap Singh
 https://github.com/karanpratapsingh/system-design
 
+## REST API
+https://github.com/aasthas2022/SDE-Interview-and-Prep-Roadmap/blob/main/System%20Design/RESTfulArchitecture.md
+
 ## AI very basics 1 hr in Hindi - Apna college
 https://www.youtube.com/watch?v=bZxAKA69xqg
 
